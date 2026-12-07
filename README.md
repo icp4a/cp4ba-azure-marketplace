@@ -65,9 +65,3 @@ Before deploying, ensure you have:
 - An **LDAP / directory services server** (e.g., Azure Active Directory, IBM Security Directory Server)
 
 ---
-
-## License
-
-By deploying this offering you accept the IBM Cloud Pak for Business Automation license:
-- [CP4BA License (v24.0.0)](https://ibm.biz/cp4ba_license_2400)
-- [CP4BA Reserved License (v24.0.0)](https://ibm.biz/cp4ba-reserved-license-2400)
